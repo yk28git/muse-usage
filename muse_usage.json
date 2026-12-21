@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T06:01:12+09:00",
+  "updated_at": "2026-12-21T09:01:07+09:00",
   "plan": "Free",
   "weekly": {
-    "percent_used": 12,
+    "percent_used": 16,
     "resets_at": "2026-12-26T18:56:00+09:00"
   },
   "additional_tokens": null
